@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-teal-primary: #087e83;
+  --color-teal-dark: #066368;
+  --color-teal-light: #0d999f;
+  --color-navy: #18354b;
+  --color-navy-deep: #102536;
+  --color-mint: #e8f5f2;
+  --color-mint-soft: #f1faf8;
+  --color-surface: #f3f6f7;
+  --color-charcoal: #303b40;
+  --color-slate-muted: #52626a;
+
+  --font-heading: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-highlight: var(--font-dm), "DM Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: #ffffff;
+  color: #303b40;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background-color: #087e83;
+  color: #ffffff;
+}
+
+/* Subtle architectural card shadows */
+.shadow-clinic {
+  box-shadow: 0 10px 35px -12px rgba(24, 53, 75, 0.08),
+    0 2px 8px -2px rgba(24, 53, 75, 0.04);
+}
+
+.shadow-clinic-hover {
+  box-shadow: 0 22px 48px -16px rgba(8, 126, 131, 0.16),
+    0 6px 16px -4px rgba(24, 53, 75, 0.06);
+}
